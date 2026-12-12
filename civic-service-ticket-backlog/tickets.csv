@@ -1,0 +1,8 @@
+ticket_id,category,opened_on,closed_on
+101,Streetlights,2026-11-01,2026-11-03
+102,Streetlights,2026-11-02,
+103,Waste,2026-11-08,2026-11-09
+104,Waste,2026-11-12,
+105,Waste,2026-11-17,
+106,Roads,2026-11-01,2026-11-06
+107,Roads,2026-11-20,2026-12-01
