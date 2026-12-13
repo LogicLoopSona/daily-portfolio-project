@@ -1,0 +1,5 @@
+sku,stock_on_hand,daily_demand,lead_time_days,safety_stock
+PACK-01,20,6,4,8
+TAPE-02,15,4,3,3
+LABEL-03,70,5,5,10
+BIN-04,10,0,2,3
