@@ -1,0 +1,11 @@
+visitor,channel,event,occurred_at
+v1,Search,visit,2026-01-01 08:00
+v1,Search,signup,2026-01-01 09:00
+v1,Search,signup,2026-01-01 09:05
+v2,Search,visit,2026-01-01 09:00
+v3,Social,signup,2026-01-01 08:00
+v3,Social,visit,2026-01-01 09:00
+v4,Social,visit,2026-01-01 07:00
+v4,Social,signup,2026-01-02 07:00
+v5,Referral,signup,2026-01-01 07:00
+v6,Direct,visit,2026-01-01 07:00
