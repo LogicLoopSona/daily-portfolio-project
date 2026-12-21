@@ -1,0 +1,7 @@
+invoice_id,shipment_id,carrier,base_rate,billed_base,fuel_surcharge,accessorial_code,accessorial_billed,accessorial_approved
+INV-1001,SHP-501,Northstar Freight,850,850,102,LIFTGATE,45,45
+INV-1002,SHP-502,BlueRoute,620,680,74,DETENTION,90,30
+INV-1003,SHP-503,Northstar Freight,910,910,109,NONE,0,0
+INV-1004,SHP-504,MetroHaul,475,475,57,RESIDENTIAL,35,0
+INV-1005,SHP-505,BlueRoute,720,720,86,INSIDE_DELIVERY,40,40
+INV-1005,SHP-505,BlueRoute,720,720,86,INSIDE_DELIVERY,40,40
