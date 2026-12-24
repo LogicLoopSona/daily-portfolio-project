@@ -1,20 +1,41 @@
-# Daily Portfolio Projects
+# Sona Gupta | Daily Portfolio Projects
 
-Small Python, SQL, Excel, and data analysis projects by Sona Gupta. Each project has its own folder with a short description, sample data, and instructions to run the code or open the workbook.
+A collection of 10 practical, reproducible Python and SQL projects covering data analytics, operational decisions, payments, logistics, education, and cost monitoring. Each project tackles a specific problem, includes sample data and run instructions, and explains its assumptions.
 
-## Featured projects
+## Start here: featured projects
 
-| Project | Tools | What it shows |
+| Project | Tools | What it demonstrates |
 | --- | --- | --- |
-| [Bus Headway Audit](bus-headway-audit/) | Python | Compares gaps between bus departures. In the sample, Route A's median gap is 10 minutes and its longest gap is 25 minutes. |
-| [Newsletter Signup Funnel](newsletter-signup-funnel/) | Python, SQLite | Measures signup rates by marketing channel while counting duplicate signup events only once per visitor and channel. |
-| [Warehouse Reorder Planner](warehouse-reorder-planner/) | Python | Flags items for replenishment using daily demand, supplier lead time, and safety stock. |
+| [India UPI Monthly Trends Explorer](india-upi-monthly-trends/) | Python | Compares monthly volume with calendar-day averages. Using a dated NPCI snapshot, November 2026 volume fell 2.95% while average daily volume rose 0.28%. |
+| [Freight Invoice Audit](freight-invoice-audit/) | Python | Checks billed rates, approved fees and duplicate invoices; includes synthetic sample data, CSV output, and unit tests. |
+| [SaaS Spend Anomaly Monitor](saas-spend-anomaly-monitor/) | Python | Flags spending above a three-observation baseline and validates sample billing data. |
+| [Newsletter Signup Funnel](newsletter-signup-funnel/) | Python, SQLite | Measures conversion by marketing channel and counts duplicate signups only once per visitor and channel. |
 
-## More projects
+## Project library
 
-| Project | Tools | What it shows |
+| Project | Tools | What it demonstrates |
 | --- | --- | --- |
-| [Film Festival Schedule Planner](film-festival-schedule-planner/) | Python | Uses earliest-finish scheduling to fit four of six sample screenings into one day without overlaps. |
-| [Civic Service Ticket Backlog](civic-service-ticket-backlog/) | Python, SQLite | Compares open service tickets and average resolution times by category. |
+| [Bus Headway Audit](bus-headway-audit/) | Python | Compares gaps between bus departures and identifies irregular headways. |
+| [Warehouse Reorder Planner](warehouse-reorder-planner/) | Python | Uses demand, supplier lead time, and safety stock to identify replenishment needs. |
+| [Film Festival Schedule Planner](film-festival-schedule-planner/) | Python | Finds a schedule of non-overlapping screenings using earliest-finish scheduling. |
+| [Civic Service Ticket Backlog](civic-service-ticket-backlog/) | Python, SQLite | Compares open tickets and resolution times by service category. |
+| [EV Charging Availability Gap Analyzer](india-ev-charging-gap/) | Python | Compares installed and operational chargers using illustrative state-level data. |
+| [Quiz Question Audit](quiz-question-audit/) | Python | Finds low-accuracy questions and distinguishes explicit skipped answers from missing responses. |
 
-For a quick demo, open the Bus Headway Audit folder and run `py audit.py` on Windows or `python3 audit.py` on macOS or Linux. It uses the included fictional data and requires no extra packages.
+## Quick demo
+
+Open the UPI Trends Explorer for a real-data example, or run the bus audit with its included fictional data:
+
+```bash
+cd bus-headway-audit
+python audit.py
+```
+
+The Python demo needs no extra packages. Each folder's README has its own instructions, data notes, and limitations. Some projects were prepared with AI assistance; the source code and documented assumptions are available for review. Synthetic datasets are labeled and should not be interpreted as real-world performance.
+
+## Connect
+
+- [GitHub profile](https://github.com/LogicLoopSona)
+- [LinkedIn](https://www.linkedin.com/in/sona-gupta-260170338/)
+
+Feedback and suggestions for future technical projects are welcome.
