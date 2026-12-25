@@ -1,0 +1,13 @@
+order_id,channel,shipped_on
+A001,web,2026-09-01
+A002,web,2026-09-10
+A003,web,2026-09-28
+A004,marketplace,2026-09-12
+A005,marketplace,2026-09-30
+B001,web,2026-10-01
+B002,web,2026-10-05
+B003,web,2026-10-31
+B004,marketplace,2026-10-15
+B005,marketplace,2026-10-29
+C001,web,2026-11-05
+C002,marketplace,2026-11-07
