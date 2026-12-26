@@ -1,0 +1,9 @@
+invoice_id,invoice_date,amount,vendor
+INV-01,2026-12-01,500.00,Demo A
+INV-02,2026-12-02,0,Demo B
+INV-03,2026-12-03,125.5,Demo C
+ INV-03 ,2026-12-03,125.5,Demo C
+INV-04,2026-02-30,450.00,Demo D
+INV-05,2026-12-05,900,
+INV-06,2026-12-06,-25,Demo E
+INV-07,07/12/2026,100,Demo F
