@@ -1,0 +1,9 @@
+{
+  "key": "invoice_id",
+  "columns": {
+    "invoice_id": "text",
+    "invoice_date": "date",
+    "amount": "nonnegative_decimal",
+    "vendor": "text"
+  }
+}

@@ -1,11 +1,12 @@
 # Sona Gupta | Daily Portfolio Projects
 
-A collection of 11 practical, reproducible Python and SQL projects covering data analytics, operational decisions, payments, logistics, education, and cost monitoring. Each project tackles a specific problem, includes sample data and run instructions, and explains its assumptions.
+A collection of 12 practical, reproducible Python and SQL projects covering data analytics, operational decisions, payments, logistics, education, and cost monitoring. Each project tackles a specific problem, includes sample data and run instructions, and explains its assumptions.
 
 ## Start here: featured projects
 
 | Project | Tools | What it demonstrates |
 | --- | --- | --- |
+| [CSV Quality Gate](csv-quality-gate/) | Python, JSON | Audits CSV schemas, duplicates, missing values, dates and amounts before analysis; nine tests. |
 | [Returns Rate by Cohort](returns-cohort-analysis/) | Python, SQLite | Measures 30-day return rates by mature shipment-month cohort and channel, with synthetic data and eight tests. |
 | [India UPI Monthly Trends Explorer](india-upi-monthly-trends/) | Python | Compares monthly volume with calendar-day averages. Using a dated NPCI snapshot, November 2026 volume fell 2.95% while average daily volume rose 0.28%. |
 | [Freight Invoice Audit](freight-invoice-audit/) | Python | Checks billed rates, approved fees and duplicate invoices; includes synthetic sample data, CSV output, and unit tests. |
