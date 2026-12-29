@@ -1,11 +1,12 @@
 # Sona Gupta | Daily Portfolio Projects
 
-A collection of 14 practical, reproducible Python and SQL projects covering data analytics, operational decisions, payments, logistics, education, and cost monitoring. Each project tackles a specific problem, includes sample data and run instructions, and explains its assumptions.
+A collection of 15 practical, reproducible Python and SQL projects covering data analytics, operational decisions, payments, logistics, education, and cost monitoring. Each project tackles a specific problem, includes sample data and run instructions, and explains its assumptions.
 
 ## Start here: featured projects
 
 | Project | Tools | What it demonstrates |
 | --- | --- | --- |
+| [Feature Distribution Drift Audit](feature-drift-audit/) | Python, JSON | Compares fixed-bin feature distributions, missingness and unseen categories; 12 tests. |
 | [Daily Demand Forecast Backtest](demand-forecast-backtest/) | Python, CSV | Compares three one-day-ahead demand baselines using leakage-safe rolling evaluation and 11 tests. |
 | [Retail Basket Affinity](retail-basket-affinity/) | Python, CSV | Finds product-pair support, confidence and lift using distinct synthetic baskets; nine tests. |
 | [CSV Quality Gate](csv-quality-gate/) | Python, JSON | Audits CSV schemas, duplicates, missing values, dates and amounts before analysis; nine tests. |
