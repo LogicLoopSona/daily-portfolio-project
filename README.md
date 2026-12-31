@@ -1,11 +1,12 @@
 # Sona Gupta | Daily Portfolio Projects
 
-A collection of 16 practical, reproducible Python and SQL projects covering data analytics, operational decisions, payments, logistics, education, and cost monitoring. Each project tackles a specific problem, includes sample data and run instructions, and explains its assumptions.
+A collection of 17 practical, reproducible Python and SQL projects covering data analytics, operational decisions, payments, logistics, education, and cost monitoring. Each project tackles a specific problem, includes sample data and run instructions, and explains its assumptions.
 
 ## Start here: featured projects
 
 | Project | Tools | What it demonstrates |
 | --- | --- | --- |
+| [Cost-Sensitive Classification Threshold Lab](classification-threshold-lab/) | Python, CSV | Selects a threshold on validation data, compares an untouched test set to 0.5; 12 tests. |
 | [Monthly Recurring Revenue Bridge](mrr-revenue-bridge/) | Python, SQLite | Reconciles opening and closing MRR via joins, UNION, subquery and six movement classes; 12 tests. |
 | [Feature Distribution Drift Audit](feature-drift-audit/) | Python, JSON | Compares fixed-bin feature distributions, missingness and unseen categories; 12 tests. |
 | [Daily Demand Forecast Backtest](demand-forecast-backtest/) | Python, CSV | Compares three one-day-ahead demand baselines using leakage-safe rolling evaluation and 11 tests. |
