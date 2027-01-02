@@ -1,11 +1,12 @@
 # Sona Gupta | Daily Portfolio Projects
 
-A collection of 18 practical, reproducible Python and SQL projects covering data analytics, operational decisions, payments, logistics, education, and cost monitoring. Each project tackles a specific problem, includes sample data and run instructions, and explains its assumptions.
+A collection of 19 practical, reproducible Python and SQL projects covering data analytics, operational decisions, payments, logistics, education, and cost monitoring. Each project tackles a specific problem, includes sample data and run instructions, and explains its assumptions.
 
 ## Start here: featured projects
 
 | Project | Tools | What it demonstrates |
 | --- | --- | --- |
+| [A/B Experiment Allocation Audit](ab-experiment-allocation-audit/) | Python, CSV | Checks sample ratio mismatch with a primary chi-square test and adjusted segment diagnostics; 13 tests. |
 | [SQL Join Cardinality Audit](sql-join-cardinality-audit/) | Python, SQLite | Predicts join row counts and catches duplicate-key fan-out before aggregation; 15 tests. |
 | [Cost-Sensitive Classification Threshold Lab](classification-threshold-lab/) | Python, CSV | Selects a threshold on validation data, compares an untouched test set to 0.5; 12 tests. |
 | [Monthly Recurring Revenue Bridge](mrr-revenue-bridge/) | Python, SQLite | Reconciles opening and closing MRR via joins, UNION, subquery and six movement classes; 12 tests. |
